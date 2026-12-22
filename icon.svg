@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
 <circle cx="128" cy="128" r="128" fill="#1e6fbf"/>
-<g fill="#fff">
+<g transform="translate(128,128) scale(1.13) translate(-123,-123)"><g fill="#fff">
 <rect x="62" y="162" width="26" height="44" rx="4"/><rect x="100" y="138" width="26" height="68" rx="4"/>
 <rect x="138" y="110" width="26" height="96" rx="4"/><rect x="176" y="78" width="26" height="128" rx="4"/>
 </g>
 <path d="M44 150 C 90 140, 130 110, 168 64" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
 <polygon points="184,40 142,52 176,86" fill="#fff"/>
 <g transform="translate(82,76)" fill="#fff"><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(0)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(45)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(90)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(135)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(180)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(225)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(270)"/><rect x="-6" y="-37" width="12" height="14" rx="2" transform="rotate(315)"/><circle r="26"/><circle r="11" fill="#1e6fbf"/></g>
+</g>
 </svg>
